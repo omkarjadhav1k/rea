@@ -6,11 +6,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/morluto/rea.git"
+    "url": "git+https://github.com/omkarjadhav1k/rea.git"
   },
   "homepage": "https://rea.tools",
   "bugs": {
-    "url": "https://github.com/morluto/rea/issues"
+    "url": "https://github.com/omkarjadhav1k/rea/issues"
   },
   "keywords": [
     "reverse-engineering",

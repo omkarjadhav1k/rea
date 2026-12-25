@@ -9,10 +9,12 @@
 ถามเอเจนต์เขียนโค้ดของคุณเกี่ยวกับแอป เกม หรือเว็บไซต์ได้เลย REA ช่วยให้เอเจนต์มองเข้าไปข้างใน<br />
 อธิบายว่าฟีเจอร์ทำงานอย่างไร แสดงหลักฐาน และสร้างเวอร์ชันของคุณเองสำหรับโปรเจกต์ของคุณ
 
-[![ดาวบน GitHub](https://img.shields.io/github/stars/morluto/rea?style=flat-square&logo=github)](https://github.com/morluto/rea/stargazers)
+[![ดาวบน GitHub](https://img.shields.io/github/stars/omkarjadhav1k/rea?style=flat-square&logo=github)](https://github.com/omkarjadhav1k/rea/stargazers)
 [![ยอดดาวน์โหลด npm รายเดือน](https://img.shields.io/npm/dm/rea-agents?style=flat-square&label=npm%20downloads)](https://www.npmjs.com/package/rea-agents)
 [![สัญญาอนุญาต MIT](https://img.shields.io/badge/license-MIT-f4c430?style=flat-square)](../../LICENSE)
 [![skills.sh](https://skills.sh/b/morluto/rea?style=flat-square)](https://skills.sh/morluto/rea/reverse-engineer-anything)
+
+<sub>Fork maintained at [omkarjadhav1k/rea](https://github.com/omkarjadhav1k/rea) · Upstream: [morluto/rea](https://github.com/morluto/rea) ([MIT](../../LICENSE))</sub>
 
 <sub>[English](../../README.md) · [简体中文](README_zh.md) · [繁體中文](README_zh-TW.md) · [日本語](README_ja.md) · [한국어](README_ko.md) · [Türkçe](README_tr.md) · [Русский](README_ru.md) · [Tiếng Việt](README_vi.md) · **ไทย** · [Deutsch](README_de.md) · [Español](README_es.md) · [Français](README_fr.md) · [Українська](README_uk.md) · [Polski](README_pl.md) · [Português (Brasil)](README_pt-BR.md) · [العربية](README_ar.md) · [فارسی](README_fa.md) · [Bahasa Indonesia](README_id.md) · [Italiano](README_it.md) · [Ελληνικά](README_el.md) · [മലയാളം](README_ml.md) · [Roman Urdu](README_ur-Latn.md) · [Română](README_ro.md) · [Български](README_bg.md) · [हिन्दी](README_hi.md) · [Nederlands](README_nl.md) · [বাংলা](README_bn.md)</sub>
 
@@ -120,8 +122,8 @@ flag กับโปรแกรมต้นฉบับ [อ่านกรณ�
 [ดูกรณีศึกษาทั้งหมด](https://rea.tools/th/showcase/)
 
 เคยใช้ REA กับอะไรที่น่าสนใจไหม? แบ่งปันผ่าน
-[issue](https://github.com/morluto/rea/issues) หรือ
-[pull request](https://github.com/morluto/rea/pulls) พร้อมบอกเป้าหมาย คำถามของคุณ
+[issue](https://github.com/omkarjadhav1k/rea/issues) หรือ
+[pull request](https://github.com/omkarjadhav1k/rea/pulls) พร้อมบอกเป้าหมาย คำถามของคุณ
 และสิ่งที่คุณค้นพบ
 
 ## REA ทำงานอย่างไร
@@ -183,12 +185,12 @@ REA รองรับไบนารีเนทีฟ แอป JavaScript แ
 
 - **[Discord](https://discord.gg/GkcryMnJDM)**: ถามคำถามและแบ่งปันสิ่งที่คุณกำลังตรวจสอบ
 - **[X (@reatools)](https://x.com/reatools)**: รุ่นใหม่และตัวอย่างการใช้งานใหม่
-- **[GitHub issues](https://github.com/morluto/rea/issues)**: รายงานบั๊ก หรือขอฟีเจอร์หรือรูปแบบไฟล์ใหม่
+- **[GitHub issues](https://github.com/omkarjadhav1k/rea/issues)**: รายงานบั๊ก หรือขอฟีเจอร์หรือรูปแบบไฟล์ใหม่
 
 ## การมีส่วนร่วม
 
-เรายินดีรับความช่วยเหลือในการพัฒนา REA! [เปิด issue](https://github.com/morluto/rea/issues)
-เพื่อรายงานบั๊กหรือเสนอฟีเจอร์ หรือ[ส่ง pull request](https://github.com/morluto/rea/pulls)
+เรายินดีรับความช่วยเหลือในการพัฒนา REA! [เปิด issue](https://github.com/omkarjadhav1k/rea/issues)
+เพื่อรายงานบั๊กหรือเสนอฟีเจอร์ หรือ[ส่ง pull request](https://github.com/omkarjadhav1k/rea/pulls)
 เพื่อปรับปรุงโค้ดหรือเอกสาร ดู [CONTRIBUTING.md](../../CONTRIBUTING.md) สำหรับการตั้งค่า
 สภาพแวดล้อมพัฒนาและการตรวจสอบ และดู[คู่มือการทดสอบ](../development/testing.md)
 สำหรับแนวทางการตรวจยืนยัน
@@ -199,11 +201,11 @@ REA รองรับไบนารีเนทีฟ แอป JavaScript แ
   <img src="../../website/public/contributors/avatars.png" alt="ผู้ร่วมพัฒนา REA" />
 </a>
 
-<a href="https://www.star-history.com/?repos=morluto%2Frea&amp;type=date">
+<a href="https://www.star-history.com/?repos=omkarjadhav1k%2Frea&amp;type=date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=morluto/rea&amp;type=date&amp;theme=dark&amp;legend=top-left" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=morluto/rea&amp;type=date" />
-    <img alt="ประวัติดาว GitHub ของ REA" src="https://api.star-history.com/chart?repos=morluto/rea&amp;type=date" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=omkarjadhav1k/rea&amp;type=date&amp;theme=dark&amp;legend=top-left" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=omkarjadhav1k/rea&amp;type=date" />
+    <img alt="ประวัติดาว GitHub ของ REA" src="https://api.star-history.com/chart?repos=omkarjadhav1k/rea&amp;type=date" />
   </picture>
 </a>
 

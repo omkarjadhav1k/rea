@@ -9,10 +9,12 @@
 Tanyakan kepada agen coding Anda tentang sebuah aplikasi, gim, atau situs web. REA membantunya melihat ke dalam,<br />
 menjelaskan cara kerja sebuah fitur, menunjukkan buktinya, dan membuat versinya untuk proyek Anda.
 
-[![Bintang GitHub](https://img.shields.io/github/stars/morluto/rea?style=flat-square&logo=github)](https://github.com/morluto/rea/stargazers)
+[![Bintang GitHub](https://img.shields.io/github/stars/omkarjadhav1k/rea?style=flat-square&logo=github)](https://github.com/omkarjadhav1k/rea/stargazers)
 [![Unduhan npm bulanan](https://img.shields.io/npm/dm/rea-agents?style=flat-square&label=npm%20downloads)](https://www.npmjs.com/package/rea-agents)
 [![Lisensi MIT](https://img.shields.io/badge/license-MIT-f4c430?style=flat-square)](../../LICENSE)
 [![skills.sh](https://skills.sh/b/morluto/rea?style=flat-square)](https://skills.sh/morluto/rea/reverse-engineer-anything)
+
+<sub>Fork maintained at [omkarjadhav1k/rea](https://github.com/omkarjadhav1k/rea) · Upstream: [morluto/rea](https://github.com/morluto/rea) ([MIT](../../LICENSE))</sub>
 
 <sub>[English](../../README.md) · [简体中文](README_zh.md) · [繁體中文](README_zh-TW.md) · [日本語](README_ja.md) · [한국어](README_ko.md) · [Türkçe](README_tr.md) · [Русский](README_ru.md) · [Tiếng Việt](README_vi.md) · [ไทย](README_th.md) · [Deutsch](README_de.md) · [Español](README_es.md) · [Français](README_fr.md) · [Українська](README_uk.md) · [Polski](README_pl.md) · [Português (Brasil)](README_pt-BR.md) · [العربية](README_ar.md) · [فارسی](README_fa.md) · **Bahasa Indonesia** · [Italiano](README_it.md) · [Ελληνικά](README_el.md) · [മലയാളം](README_ml.md) · [Roman Urdu](README_ur-Latn.md) · [Română](README_ro.md) · [Български](README_bg.md) · [हिन्दी](README_hi.md) · [Nederlands](README_nl.md) · [বাংলা](README_bn.md)</sub>
 
@@ -132,8 +134,8 @@ mengarahkannya ke pemain.
 [Lihat semua studi kasus](https://rea.tools/id/showcase/)
 
 Pernah memakai REA untuk sesuatu yang menarik? Bagikan melalui
-[issue](https://github.com/morluto/rea/issues) atau
-[pull request](https://github.com/morluto/rea/pulls) beserta targetnya,
+[issue](https://github.com/omkarjadhav1k/rea/issues) atau
+[pull request](https://github.com/omkarjadhav1k/rea/pulls) beserta targetnya,
 pertanyaan Anda, dan apa yang Anda temukan.
 
 ## Cara Kerja REA
@@ -197,13 +199,13 @@ Laporkan kerentanan melalui [SECURITY.md](../../SECURITY.md).
 
 - **[Discord](https://discord.gg/GkcryMnJDM)**: ajukan pertanyaan dan bagikan apa yang sedang Anda selidiki.
 - **[X (@reatools)](https://x.com/reatools)**: rilis dan contoh penggunaan baru.
-- **[Issue GitHub](https://github.com/morluto/rea/issues)**: laporkan bug atau minta fitur maupun format berkas baru.
+- **[Issue GitHub](https://github.com/omkarjadhav1k/rea/issues)**: laporkan bug atau minta fitur maupun format berkas baru.
 
 ## Berkontribusi
 
 Kami akan senang sekali jika Anda membantu REA!
-[Buka issue](https://github.com/morluto/rea/issues) untuk melaporkan bug atau
-menyarankan fitur, atau [kirim pull request](https://github.com/morluto/rea/pulls)
+[Buka issue](https://github.com/omkarjadhav1k/rea/issues) untuk melaporkan bug atau
+menyarankan fitur, atau [kirim pull request](https://github.com/omkarjadhav1k/rea/pulls)
 untuk memperbaiki kode atau dokumentasi. Lihat [CONTRIBUTING.md](../../CONTRIBUTING.md)
 untuk penyiapan pengembangan dan pemeriksaan, serta
 [panduan pengujian](../development/testing.md) untuk jalur verifikasi.
@@ -215,11 +217,11 @@ build, dan menyumbangkan perbaikan.
   <img src="../../website/public/contributors/avatars.png" alt="Kontributor REA" />
 </a>
 
-<a href="https://www.star-history.com/?repos=morluto%2Frea&amp;type=date">
+<a href="https://www.star-history.com/?repos=omkarjadhav1k%2Frea&amp;type=date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=morluto/rea&amp;type=date&amp;theme=dark&amp;legend=top-left" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=morluto/rea&amp;type=date" />
-    <img alt="Riwayat bintang GitHub REA" src="https://api.star-history.com/chart?repos=morluto/rea&amp;type=date" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=omkarjadhav1k/rea&amp;type=date&amp;theme=dark&amp;legend=top-left" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=omkarjadhav1k/rea&amp;type=date" />
+    <img alt="Riwayat bintang GitHub REA" src="https://api.star-history.com/chart?repos=omkarjadhav1k/rea&amp;type=date" />
   </picture>
 </a>
 

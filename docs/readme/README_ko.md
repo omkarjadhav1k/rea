@@ -9,10 +9,12 @@
 코딩 에이전트에게 앱, 게임, 웹사이트에 대해 물어보세요. REA를 쓰면 에이전트가 그 안을 들여다보고,<br />
 기능의 작동 원리를 설명하고, 근거를 보여 주고, 내 프로젝트에 맞는 버전을 만들 수 있습니다.
 
-[![GitHub 스타](https://img.shields.io/github/stars/morluto/rea?style=flat-square&logo=github)](https://github.com/morluto/rea/stargazers)
+[![GitHub 스타](https://img.shields.io/github/stars/omkarjadhav1k/rea?style=flat-square&logo=github)](https://github.com/omkarjadhav1k/rea/stargazers)
 [![월간 npm 다운로드](https://img.shields.io/npm/dm/rea-agents?style=flat-square&label=npm%20downloads)](https://www.npmjs.com/package/rea-agents)
 [![MIT 라이선스](https://img.shields.io/badge/license-MIT-f4c430?style=flat-square)](../../LICENSE)
 [![skills.sh](https://skills.sh/b/morluto/rea?style=flat-square)](https://skills.sh/morluto/rea/reverse-engineer-anything)
+
+<sub>Fork maintained at [omkarjadhav1k/rea](https://github.com/omkarjadhav1k/rea) · Upstream: [morluto/rea](https://github.com/morluto/rea) ([MIT](../../LICENSE))</sub>
 
 <sub>[English](../../README.md) · [简体中文](README_zh.md) · [繁體中文](README_zh-TW.md) · [日本語](README_ja.md) · **한국어** · [Türkçe](README_tr.md) · [Русский](README_ru.md) · [Tiếng Việt](README_vi.md) · [ไทย](README_th.md) · [Deutsch](README_de.md) · [Español](README_es.md) · [Français](README_fr.md) · [Українська](README_uk.md) · [Polski](README_pl.md) · [Português (Brasil)](README_pt-BR.md) · [العربية](README_ar.md) · [فارسی](README_fa.md) · [Bahasa Indonesia](README_id.md) · [Italiano](README_it.md) · [Ελληνικά](README_el.md) · [മലയാളം](README_ml.md) · [Roman Urdu](README_ur-Latn.md) · [Română](README_ro.md) · [Български](README_bg.md) · [हिन्दी](README_hi.md) · [Nederlands](README_nl.md) · [বাংলা](README_bn.md)</sub>
 
@@ -120,8 +122,8 @@ PC-98 게임이 탄환 고리의 간격을 정하고 플레이어를 겨냥하�
 [모든 사례 보기](https://rea.tools/ko/showcase/)
 
 REA로 흥미로운 것을 분석해 보셨나요? 대상, 질문, 알아낸 내용을 담아
-[issue](https://github.com/morluto/rea/issues)나
-[pull request](https://github.com/morluto/rea/pulls)로 공유해 주세요.
+[issue](https://github.com/omkarjadhav1k/rea/issues)나
+[pull request](https://github.com/omkarjadhav1k/rea/pulls)로 공유해 주세요.
 
 ## REA의 작동 방식
 
@@ -181,12 +183,12 @@ Hopper가 꼭 필요한지, 내 앱이 업로드되는지, 문제가 생기면 �
 
 - **[Discord](https://discord.gg/GkcryMnJDM)**: 질문하고, 조사 중인 내용을 공유하세요.
 - **[X (@reatools)](https://x.com/reatools)**: 새 릴리스와 새 사례 소식.
-- **[GitHub issues](https://github.com/morluto/rea/issues)**: 버그를 알리거나 기능 또는 파일 형식 지원을 요청하세요.
+- **[GitHub issues](https://github.com/omkarjadhav1k/rea/issues)**: 버그를 알리거나 기능 또는 파일 형식 지원을 요청하세요.
 
 ## 기여
 
-REA에 도움을 보태 주세요! [issue를 등록](https://github.com/morluto/rea/issues)해
-버그를 알리거나 기능을 제안하거나, [pull request를 보내](https://github.com/morluto/rea/pulls)
+REA에 도움을 보태 주세요! [issue를 등록](https://github.com/omkarjadhav1k/rea/issues)해
+버그를 알리거나 기능을 제안하거나, [pull request를 보내](https://github.com/omkarjadhav1k/rea/pulls)
 코드와 문서를 개선할 수 있습니다. 개발 환경과 검사 항목은
 [CONTRIBUTING.md](../../CONTRIBUTING.md), 검증 절차는
 [테스트 가이드](../development/testing.md)를 참고하세요.
@@ -197,11 +199,11 @@ REA를 사용하고, 버그를 보고하고, 빌드를 테스트하고, 수정�
   <img src="../../website/public/contributors/avatars.png" alt="REA 기여자" />
 </a>
 
-<a href="https://www.star-history.com/?repos=morluto%2Frea&amp;type=date">
+<a href="https://www.star-history.com/?repos=omkarjadhav1k%2Frea&amp;type=date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=morluto/rea&amp;type=date&amp;theme=dark&amp;legend=top-left" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=morluto/rea&amp;type=date" />
-    <img alt="REA GitHub 스타 기록" src="https://api.star-history.com/chart?repos=morluto/rea&amp;type=date" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=omkarjadhav1k/rea&amp;type=date&amp;theme=dark&amp;legend=top-left" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=omkarjadhav1k/rea&amp;type=date" />
+    <img alt="REA GitHub 스타 기록" src="https://api.star-history.com/chart?repos=omkarjadhav1k/rea&amp;type=date" />
   </picture>
 </a>
 

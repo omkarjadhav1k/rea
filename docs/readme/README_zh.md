@@ -9,10 +9,12 @@
 向你的编程智能体询问某个应用、游戏或网站。REA 让它深入内部查看，<br />
 解释功能如何运作、展示证据，并为你的项目实现一个类似的版本。
 
-[![GitHub stars](https://img.shields.io/github/stars/morluto/rea?style=flat-square&logo=github)](https://github.com/morluto/rea/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/omkarjadhav1k/rea?style=flat-square&logo=github)](https://github.com/omkarjadhav1k/rea/stargazers)
 [![Monthly npm downloads](https://img.shields.io/npm/dm/rea-agents?style=flat-square&label=npm%20downloads)](https://www.npmjs.com/package/rea-agents)
 [![MIT license](https://img.shields.io/badge/license-MIT-f4c430?style=flat-square)](../../LICENSE)
 [![skills.sh](https://skills.sh/b/morluto/rea?style=flat-square)](https://skills.sh/morluto/rea/reverse-engineer-anything)
+
+<sub>Fork maintained at [omkarjadhav1k/rea](https://github.com/omkarjadhav1k/rea) · Upstream: [morluto/rea](https://github.com/morluto/rea) ([MIT](../../LICENSE))</sub>
 
 <sub>[English](../../README.md) · **简体中文** · [繁體中文](README_zh-TW.md) · [日本語](README_ja.md) · [한국어](README_ko.md) · [Türkçe](README_tr.md) · [Русский](README_ru.md) · [Tiếng Việt](README_vi.md) · [ไทย](README_th.md) · [Deutsch](README_de.md) · [Español](README_es.md) · [Français](README_fr.md) · [Українська](README_uk.md) · [Polski](README_pl.md) · [Português (Brasil)](README_pt-BR.md) · [العربية](README_ar.md) · [فارسی](README_fa.md) · [Bahasa Indonesia](README_id.md) · [Italiano](README_it.md) · [Ελληνικά](README_el.md) · [മലയാളം](README_ml.md) · [Roman Urdu](README_ur-Latn.md) · [Română](README_ro.md) · [Български](README_bg.md) · [हिन्दी](README_hi.md) · [Nederlands](README_nl.md) · [বাংলা](README_bn.md)</sub>
 
@@ -98,7 +100,7 @@ npx rea-agents setup
 
 [查看全部案例](https://rea.tools/zh-CN/showcase/)
 
-用 REA 分析过有趣的东西？欢迎通过 [issue](https://github.com/morluto/rea/issues) 或 [pull request](https://github.com/morluto/rea/pulls) 分享，说明目标、你的问题和你的发现。
+用 REA 分析过有趣的东西？欢迎通过 [issue](https://github.com/omkarjadhav1k/rea/issues) 或 [pull request](https://github.com/omkarjadhav1k/rea/pulls) 分享，说明目标、你的问题和你的发现。
 
 ## REA 的工作原理
 
@@ -144,11 +146,11 @@ REA 支持原生二进制文件、JavaScript 和 Electron 应用、网站、.NET
 
 - **[Discord](https://discord.gg/GkcryMnJDM)**：提问，分享你正在调查的内容。
 - **[X (@reatools)](https://x.com/reatools)**：版本发布和新案例。
-- **[GitHub issues](https://github.com/morluto/rea/issues)**：报告错误，或请求新功能、新文件格式。
+- **[GitHub issues](https://github.com/omkarjadhav1k/rea/issues)**：报告错误，或请求新功能、新文件格式。
 
 ## 参与贡献
 
-欢迎帮助改进 REA！你可以[提交 issue](https://github.com/morluto/rea/issues) 报告错误或建议功能，也可以[提交 pull request](https://github.com/morluto/rea/pulls) 改进代码或文档。开发设置和检查见 [CONTRIBUTING.md](../../CONTRIBUTING.md)，验证流程见[测试指南](../development/testing.md)。
+欢迎帮助改进 REA！你可以[提交 issue](https://github.com/omkarjadhav1k/rea/issues) 报告错误或建议功能，也可以[提交 pull request](https://github.com/omkarjadhav1k/rea/pulls) 改进代码或文档。开发设置和检查见 [CONTRIBUTING.md](../../CONTRIBUTING.md)，验证流程见[测试指南](../development/testing.md)。
 
 感谢每一位使用 REA、报告错误、测试构建和贡献修复的朋友。
 
@@ -156,11 +158,11 @@ REA 支持原生二进制文件、JavaScript 和 Electron 应用、网站、.NET
   <img src="../../website/public/contributors/avatars.png" alt="REA 贡献者" />
 </a>
 
-<a href="https://www.star-history.com/?repos=morluto%2Frea&amp;type=date">
+<a href="https://www.star-history.com/?repos=omkarjadhav1k%2Frea&amp;type=date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=morluto/rea&amp;type=date&amp;theme=dark&amp;legend=top-left" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=morluto/rea&amp;type=date" />
-    <img alt="REA 的 GitHub Star 历史" src="https://api.star-history.com/chart?repos=morluto/rea&amp;type=date" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=omkarjadhav1k/rea&amp;type=date&amp;theme=dark&amp;legend=top-left" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=omkarjadhav1k/rea&amp;type=date" />
+    <img alt="REA 的 GitHub Star 历史" src="https://api.star-history.com/chart?repos=omkarjadhav1k/rea&amp;type=date" />
   </picture>
 </a>
 

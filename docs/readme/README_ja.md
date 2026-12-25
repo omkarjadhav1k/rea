@@ -9,10 +9,12 @@
 アプリやゲーム、ウェブサイトについて、コーディングエージェントに聞いてみましょう。REA を使うとエージェントが中身を調べ、<br />
 機能の仕組みを説明し、根拠を示したうえで、あなたのプロジェクト向けに同じような機能を作れます。
 
-[![GitHub stars](https://img.shields.io/github/stars/morluto/rea?style=flat-square&logo=github)](https://github.com/morluto/rea/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/omkarjadhav1k/rea?style=flat-square&logo=github)](https://github.com/omkarjadhav1k/rea/stargazers)
 [![Monthly npm downloads](https://img.shields.io/npm/dm/rea-agents?style=flat-square&label=npm%20downloads)](https://www.npmjs.com/package/rea-agents)
 [![MIT license](https://img.shields.io/badge/license-MIT-f4c430?style=flat-square)](../../LICENSE)
 [![skills.sh](https://skills.sh/b/morluto/rea?style=flat-square)](https://skills.sh/morluto/rea/reverse-engineer-anything)
+
+<sub>Fork maintained at [omkarjadhav1k/rea](https://github.com/omkarjadhav1k/rea) · Upstream: [morluto/rea](https://github.com/morluto/rea) ([MIT](../../LICENSE))</sub>
 
 <sub>[English](../../README.md) · [简体中文](README_zh.md) · [繁體中文](README_zh-TW.md) · **日本語** · [한국어](README_ko.md) · [Türkçe](README_tr.md) · [Русский](README_ru.md) · [Tiếng Việt](README_vi.md) · [ไทย](README_th.md) · [Deutsch](README_de.md) · [Español](README_es.md) · [Français](README_fr.md) · [Українська](README_uk.md) · [Polski](README_pl.md) · [Português (Brasil)](README_pt-BR.md) · [العربية](README_ar.md) · [فارسی](README_fa.md) · [Bahasa Indonesia](README_id.md) · [Italiano](README_it.md) · [Ελληνικά](README_el.md) · [മലയാളം](README_ml.md) · [Roman Urdu](README_ur-Latn.md) · [Română](README_ro.md) · [Български](README_bg.md) · [हिन्दी](README_hi.md) · [Nederlands](README_nl.md) · [বাংলা](README_bn.md)</sub>
 
@@ -98,7 +100,7 @@ PC-98 のゲームが弾の輪をどう並べ、プレイヤーに向けて狙�
 
 [すべての事例を見る](https://rea.tools/ja/showcase/)
 
-REA で面白いものを調べましたか？対象、あなたの質問、わかったことを添えて、[issue](https://github.com/morluto/rea/issues) や [pull request](https://github.com/morluto/rea/pulls) で共有してください。
+REA で面白いものを調べましたか？対象、あなたの質問、わかったことを添えて、[issue](https://github.com/omkarjadhav1k/rea/issues) や [pull request](https://github.com/omkarjadhav1k/rea/pulls) で共有してください。
 
 ## REA の仕組み
 
@@ -144,11 +146,11 @@ Hopper は必要なのか、アプリがアップロードされるのか、う�
 
 - **[Discord](https://discord.gg/GkcryMnJDM)**：質問したり、調べているものを共有したりできます。
 - **[X (@reatools)](https://x.com/reatools)**：リリース情報と新しい事例。
-- **[GitHub issues](https://github.com/morluto/rea/issues)**：バグの報告や、機能・ファイル形式のリクエスト。
+- **[GitHub issues](https://github.com/omkarjadhav1k/rea/issues)**：バグの報告や、機能・ファイル形式のリクエスト。
 
 ## 貢献する
 
-REA への貢献を歓迎します！[issue を作成](https://github.com/morluto/rea/issues)してバグや機能の提案を報告したり、[pull request を送信](https://github.com/morluto/rea/pulls)してコードやドキュメントを改善したりできます。開発環境とチェックは [CONTRIBUTING.md](../../CONTRIBUTING.md)、検証レーンは[テストガイド](../development/testing.md)を参照してください。
+REA への貢献を歓迎します！[issue を作成](https://github.com/omkarjadhav1k/rea/issues)してバグや機能の提案を報告したり、[pull request を送信](https://github.com/omkarjadhav1k/rea/pulls)してコードやドキュメントを改善したりできます。開発環境とチェックは [CONTRIBUTING.md](../../CONTRIBUTING.md)、検証レーンは[テストガイド](../development/testing.md)を参照してください。
 
 REA を使い、バグを報告し、ビルドをテストし、修正に貢献してくださるすべての方に感謝します。
 
@@ -156,11 +158,11 @@ REA を使い、バグを報告し、ビルドをテストし、修正に貢献�
   <img src="../../website/public/contributors/avatars.png" alt="REA のコントリビューター" />
 </a>
 
-<a href="https://www.star-history.com/?repos=morluto%2Frea&amp;type=date">
+<a href="https://www.star-history.com/?repos=omkarjadhav1k%2Frea&amp;type=date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=morluto/rea&amp;type=date&amp;theme=dark&amp;legend=top-left" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=morluto/rea&amp;type=date" />
-    <img alt="REA の GitHub スター履歴" src="https://api.star-history.com/chart?repos=morluto/rea&amp;type=date" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=omkarjadhav1k/rea&amp;type=date&amp;theme=dark&amp;legend=top-left" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=omkarjadhav1k/rea&amp;type=date" />
+    <img alt="REA の GitHub スター履歴" src="https://api.star-history.com/chart?repos=omkarjadhav1k/rea&amp;type=date" />
   </picture>
 </a>
 

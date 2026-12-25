@@ -9,10 +9,12 @@
 Interrogez votre agent de code sur une application, un jeu ou un site web. REA lui permet de regarder à l'intérieur,<br />
 d'expliquer comment fonctionne une fonctionnalité, de montrer les preuves et d'en créer une version pour votre projet.
 
-[![Étoiles GitHub](https://img.shields.io/github/stars/morluto/rea?style=flat-square&logo=github)](https://github.com/morluto/rea/stargazers)
+[![Étoiles GitHub](https://img.shields.io/github/stars/omkarjadhav1k/rea?style=flat-square&logo=github)](https://github.com/omkarjadhav1k/rea/stargazers)
 [![Téléchargements npm mensuels](https://img.shields.io/npm/dm/rea-agents?style=flat-square&label=npm%20downloads)](https://www.npmjs.com/package/rea-agents)
 [![Licence MIT](https://img.shields.io/badge/license-MIT-f4c430?style=flat-square)](../../LICENSE)
 [![skills.sh](https://skills.sh/b/morluto/rea?style=flat-square)](https://skills.sh/morluto/rea/reverse-engineer-anything)
+
+<sub>Fork maintained at [omkarjadhav1k/rea](https://github.com/omkarjadhav1k/rea) · Upstream: [morluto/rea](https://github.com/morluto/rea) ([MIT](../../LICENSE))</sub>
 
 <sub>[English](../../README.md) · [简体中文](README_zh.md) · [繁體中文](README_zh-TW.md) · [日本語](README_ja.md) · [한국어](README_ko.md) · [Türkçe](README_tr.md) · [Русский](README_ru.md) · [Tiếng Việt](README_vi.md) · [ไทย](README_th.md) · [Deutsch](README_de.md) · [Español](README_es.md) · **Français** · [Українська](README_uk.md) · [Polski](README_pl.md) · [Português (Brasil)](README_pt-BR.md) · [العربية](README_ar.md) · [فارسی](README_fa.md) · [Bahasa Indonesia](README_id.md) · [Italiano](README_it.md) · [Ελληνικά](README_el.md) · [മലയാളം](README_ml.md) · [Roman Urdu](README_ur-Latn.md) · [Română](README_ro.md) · [Български](README_bg.md) · [हिन्दी](README_hi.md) · [Nederlands](README_nl.md) · [বাংলা](README_bn.md)</sub>
 
@@ -128,8 +130,8 @@ le joueur. [Lire l'étude de cas](https://rea.tools/fr/showcase/th04/) ·
 [Voir toutes les études de cas](https://rea.tools/fr/showcase/)
 
 Vous avez utilisé REA sur un sujet intéressant ? Partagez-le dans une
-[issue](https://github.com/morluto/rea/issues) ou une
-[pull request](https://github.com/morluto/rea/pulls) en indiquant la cible,
+[issue](https://github.com/omkarjadhav1k/rea/issues) ou une
+[pull request](https://github.com/omkarjadhav1k/rea/pulls) en indiquant la cible,
 votre question et ce que vous avez trouvé.
 
 ## Comment fonctionne REA
@@ -197,13 +199,13 @@ Signalez les vulnérabilités via [SECURITY.md](../../SECURITY.md).
 
 - **[Discord](https://discord.gg/GkcryMnJDM)** : posez vos questions et partagez ce que vous étudiez.
 - **[X (@reatools)](https://x.com/reatools)** : nouvelles versions et nouvelles études de cas.
-- **[Issues GitHub](https://github.com/morluto/rea/issues)** : signalez un bug ou demandez une fonctionnalité ou un format de fichier.
+- **[Issues GitHub](https://github.com/omkarjadhav1k/rea/issues)** : signalez un bug ou demandez une fonctionnalité ou un format de fichier.
 
 ## Contribuer
 
-Votre aide sur REA est la bienvenue ! [Ouvrez une issue](https://github.com/morluto/rea/issues)
+Votre aide sur REA est la bienvenue ! [Ouvrez une issue](https://github.com/omkarjadhav1k/rea/issues)
 pour signaler un bug ou proposer une fonctionnalité, ou
-[envoyez une pull request](https://github.com/morluto/rea/pulls) pour améliorer
+[envoyez une pull request](https://github.com/omkarjadhav1k/rea/pulls) pour améliorer
 le code ou la documentation. Consultez [CONTRIBUTING.md](../../CONTRIBUTING.md)
 pour l'environnement de développement et les vérifications, et le
 [guide des tests](../development/testing.md) pour les procédures de
@@ -216,11 +218,11 @@ builds et contribuent des correctifs.
   <img src="../../website/public/contributors/avatars.png" alt="Personnes ayant contribué à REA" />
 </a>
 
-<a href="https://www.star-history.com/?repos=morluto%2Frea&amp;type=date">
+<a href="https://www.star-history.com/?repos=omkarjadhav1k%2Frea&amp;type=date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=morluto/rea&amp;type=date&amp;theme=dark&amp;legend=top-left" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=morluto/rea&amp;type=date" />
-    <img alt="Historique des étoiles GitHub de REA" src="https://api.star-history.com/chart?repos=morluto/rea&amp;type=date" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=omkarjadhav1k/rea&amp;type=date&amp;theme=dark&amp;legend=top-left" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=omkarjadhav1k/rea&amp;type=date" />
+    <img alt="Historique des étoiles GitHub de REA" src="https://api.star-history.com/chart?repos=omkarjadhav1k/rea&amp;type=date" />
   </picture>
 </a>
 

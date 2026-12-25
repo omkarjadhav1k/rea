@@ -9,10 +9,12 @@
 Ask your coding agent about an app, a game or a website. REA lets it look inside,<br />
 explain how a feature works, show the evidence, and build a version for your project.
 
-[![GitHub stars](https://img.shields.io/github/stars/morluto/rea?style=flat-square&logo=github)](https://github.com/morluto/rea/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/omkarjadhav1k/rea?style=flat-square&logo=github)](https://github.com/omkarjadhav1k/rea/stargazers)
 [![Monthly npm downloads](https://img.shields.io/npm/dm/rea-agents?style=flat-square&label=npm%20downloads)](https://www.npmjs.com/package/rea-agents)
 [![MIT license](https://img.shields.io/badge/license-MIT-f4c430?style=flat-square)](LICENSE)
 [![skills.sh](https://skills.sh/b/morluto/rea?style=flat-square)](https://skills.sh/morluto/rea/reverse-engineer-anything)
+
+<sub>Fork maintained at [omkarjadhav1k/rea](https://github.com/omkarjadhav1k/rea) · Upstream: [morluto/rea](https://github.com/morluto/rea) ([MIT](LICENSE))</sub>
 
 <sub>**English** · [简体中文](docs/readme/README_zh.md) · [繁體中文](docs/readme/README_zh-TW.md) · [日本語](docs/readme/README_ja.md) · [한국어](docs/readme/README_ko.md) · [Türkçe](docs/readme/README_tr.md) · [Русский](docs/readme/README_ru.md) · [Tiếng Việt](docs/readme/README_vi.md) · [ไทย](docs/readme/README_th.md) · [Deutsch](docs/readme/README_de.md) · [Español](docs/readme/README_es.md) · [Français](docs/readme/README_fr.md) · [Українська](docs/readme/README_uk.md) · [Polski](docs/readme/README_pl.md) · [Português (Brasil)](docs/readme/README_pt-BR.md) · [العربية](docs/readme/README_ar.md) · [فارسی](docs/readme/README_fa.md) · [Bahasa Indonesia](docs/readme/README_id.md) · [Italiano](docs/readme/README_it.md) · [Ελληνικά](docs/readme/README_el.md) · [മലയാളം](docs/readme/README_ml.md) · [Roman Urdu](docs/readme/README_ur-Latn.md) · [Română](docs/readme/README_ro.md) · [Български](docs/readme/README_bg.md) · [हिन्दी](docs/readme/README_hi.md) · [Nederlands](docs/readme/README_nl.md) · [বাংলা](docs/readme/README_bn.md)</sub>
 
@@ -37,6 +39,14 @@ REA connects your agent to tools for inspecting native binaries, JavaScript and
 Electron apps, .NET assemblies, and websites. You can also use the same tools
 from your terminal. Analysis runs on your computer, and results include the
 evidence and limitations behind each conclusion.
+
+Key capabilities included in this repository:
+
+- **Unified CLI & MCP server** (`rea` / `rea-agents`) for AI coding agents and terminal workflows
+- **Native binary analysis** integrating Hopper, Ghidra, IDA, Kuna, Cutter, LLDB/GDB, and Frida
+- **JavaScript, Electron & Web analysis** covering ASAR bundles, source-map recovery, browser DOM/CDP observation, and network/HAR captures
+- **Managed, mobile & firmware support** for .NET/IL2CPP/NativeAOT, Android APKs/JADX/ADB, HarmonyOS, WebAssembly, and embedded/ROM formats
+- **Evidence-first output** distinguishing observed facts, derivations, inferences, and explicit unknowns
 
 ## Get started
 
@@ -124,8 +134,8 @@ Find how the PC-98 game spaces a ring of bullets and aims it at the player.
 [See all case studies](https://rea.tools/showcase/)
 
 Used REA on something interesting? Share it in an
-[issue](https://github.com/morluto/rea/issues) or a
-[pull request](https://github.com/morluto/rea/pulls) with the target, your
+[issue](https://github.com/omkarjadhav1k/rea/issues) or a
+[pull request](https://github.com/omkarjadhav1k/rea/pulls) with the target, your
 question, and what you found.
 
 ## How REA works
@@ -187,12 +197,12 @@ Report vulnerabilities through [SECURITY.md](SECURITY.md).
 
 - **[Discord](https://discord.gg/GkcryMnJDM)**: ask questions and share what you're investigating.
 - **[X (@reatools)](https://x.com/reatools)**: releases and new showcases.
-- **[GitHub issues](https://github.com/morluto/rea/issues)**: report a bug or ask for a feature or file format.
+- **[GitHub issues](https://github.com/omkarjadhav1k/rea/issues)**: report a bug or ask for a feature or file format.
 
 ## Contributing
 
-We'd love your help with REA! [Open an issue](https://github.com/morluto/rea/issues) to
-report a bug or suggest a feature, or [send a pull request](https://github.com/morluto/rea/pulls)
+We'd love your help with REA! [Open an issue](https://github.com/omkarjadhav1k/rea/issues) to
+report a bug or suggest a feature, or [send a pull request](https://github.com/omkarjadhav1k/rea/pulls)
 to improve the code or docs. See [CONTRIBUTING.md](CONTRIBUTING.md) for
 development setup and checks, and the [testing guide](docs/development/testing.md)
 for verification lanes.
@@ -203,11 +213,11 @@ Thanks to everyone using REA, reporting bugs, testing builds, and contributing f
   <img src="website/public/contributors/avatars.png" alt="REA contributors" />
 </a>
 
-<a href="https://www.star-history.com/?repos=morluto%2Frea&amp;type=date">
+<a href="https://www.star-history.com/?repos=omkarjadhav1k%2Frea&amp;type=date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=morluto/rea&amp;type=date&amp;theme=dark&amp;legend=top-left" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=morluto/rea&amp;type=date" />
-    <img alt="REA GitHub star history" src="https://api.star-history.com/chart?repos=morluto/rea&amp;type=date" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=omkarjadhav1k/rea&amp;type=date&amp;theme=dark&amp;legend=top-left" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=omkarjadhav1k/rea&amp;type=date" />
+    <img alt="REA GitHub star history" src="https://api.star-history.com/chart?repos=omkarjadhav1k/rea&amp;type=date" />
   </picture>
 </a>
 
